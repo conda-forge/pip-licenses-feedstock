@@ -1,6 +1,6 @@
 context:
   python_min: "3.11"
-  version: "5.5.1"
+  version: "6.0.0"
 
 package:
   name: pip-licenses
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pip-licenses/pip_licenses-${{ version }}.tar.gz
-  sha256: 7df370e6e5024a3f7449abf8e4321ef868ba9a795698ad24ab6851f3e7fc65a7
+  sha256: b0598c91fb26f76a4c3258152f67104936a608636c80f67d1b1992724d293ba9
 
 build:
   noarch: python
@@ -25,7 +25,7 @@ requirements:
     - setuptools
     - setuptools-scm
   run:
-    - python >=${{ python_min }} 
+    - python >=${{ python_min }}
     - prettytable >=3.12.0
 
 tests:
@@ -53,4 +53,4 @@ about:
 extra:
   recipe-maintainers:
     - jdmarques
-    - jaromieee 
+    - jaromieee
